@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami | Tribus</title>
+    <!-- Menggunakan font Inter untuk tampilan yang bersih dan modern -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Memuat Tailwind CSS CDN untuk styling modern dan responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Konfigurasi Tailwind untuk menggunakan warna kustom -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#b7a379', // Emas Kecoklatan (Warna Dominan Baru)
+                        'secondary': '#7A5243', // Cokelat Tua (Aksen/Komplemen)
+                        'text-dark': '#343A40',
+                        'soft-gray': '#F8F9FA',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+        }
+        header {
+        background: #d9d9d9;
+        color: #121212;
+        padding: 2px 50px;
+        height: 50px;
+        width: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 1;
+        }
+        header #logo {
+            width: 150px;
+            height: auto;
+            
+        }
+        header img {
+            width: 20px;
+            height: auto;
+        }
+        #bg {
+            background-color: #b3b3b3;
+            width: 20px;
+            height: auto;
+            border-radius: 100px;
+            box-shadow: #000 1px 1px 5px;
+        }
+        header h1 {
+            font-size: 24px;
+        }
+        nav ul {
+            display: flex;
+            column-gap: 3.5px;
+        }
+        nav ul li {
+            display: inline;
+            list-style: none;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav ul li a {
+            color: #151515;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+         .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+        }
+
+         footer {
+    display: grid;
+    grid-template-columns: repeat(1 3fr);
+    background: #b7a379;
+    color: #fff;
+    text-align: center;
+    align-items: center;
+    padding: 20px;
+    margin-top: 100px;
+    background-position-y: absolute;
+    background-image: url(../images/image\ 16.png);
+    background-repeat: no-repeat;
+    background-size: 700px;
+    background-position-y: -150px;
+    background-position-x: 1205px;
+}
+.lus1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    text-align: justify;
+}
+.lus2 {
+    display: flex;
+    transform: translatey(-75px);
+    flex-direction: column;
+    justify-content: flex-start;
+    text-align: justify;
+    margin-left: 550px;
+}
+.ayam {
+    display: flex;
+    transform: translatey(-5000px);
+    flex-direction: column;
+    justify-content: flex-end;
+    text-align: right;
+    height: 414px;
+    width: 1440px;
+    overflow: hidden;
+    height: 80%;
+    width: auto ;
+}
+    </style>
+</head>
+<body class="bg-soft-gray antialiased">
+
+    <!-- Header / Navbar (Warna Emas Kecoklatan Primary) -->
+    <header>
+        <a href="../landing_page/landing-page.php"><IMG id="logo" SRC="./images/logo (2).png" height="80px" width="80px"></a>
+        <nav>
+            <ul>
+                <li><a href="../page_login/Login/wilayah.php">Login</a></li>
+                <li><a href="../page_tentang-kami/tentang.html">Tentang</a></li>
+                <li><a href="../page_faqs/faq.html">FAQs</a></li>
+                <li><a href="../page_forum-diskusi/forum-diskusi.php">Diskusi</a></li>
+                <li><img id="bg" src="images/icon/material-symbols_search-rounded.png"></li>
+                <li><img id="bg" src="images/icon/ri_facebook-line.png"></li>
+                <li><img id="bg" src="images/icon/teenyicons_frame-outline.png"></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Banner Awal / Hero Section -->
+    <section class="bg-primary py-24 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-6xl font-extrabold mb-4">Tentang Kami</h1>
+            <p class="text-xl font-light mb-8 opacity-90">Tribus: Jendela digital yang menghubungkan Anda dengan kekayaan budaya suku-suku di Indonesia.</p>
+            <a href="#py-20"><div class="inline-block px-8 py-3 bg-secondary text-white font-bold rounded-full shadow-xl hover:bg-[#966d58] transition duration-300 cursor-pointer">
+                Kenali Misi Kami
+            </div></a>
+        </div>
+    </section>
+
+    <!-- Misi, Visi, dan Nilai Inti -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-center text-text-dark mb-12">Misi, Visi, dan Nilai Inti</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Kartu Misi -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-primary card-hover transition duration-300">
+                    <div class="text-3xl text-primary mb-3">🇮🇩</div>
+                    <h3 class="text-xl font-bold text-text-dark mb-2">Misi Kami</h3>
+                    <p class="text-gray-600">Mencatat, melestarikan, dan mempopulerkan setiap cerita dan tradisi suku bangsa Indonesia melalui platform digital yang mudah diakses.</p>
+                </div>
+                <!-- Kartu Visi -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-secondary card-hover transition duration-300">
+                    <div class="text-3xl text-secondary mb-3">✨</div>
+                    <h3 class="text-xl font-bold text-text-dark mb-2">Visi Kami</h3>
+                    <p class="text-gray-600">Menjadi ensiklopedia digital terdepan dan tepercaya mengenai etnografi dan kebudayaan Nusantara di mata dunia.</p>
+                </div>
+                <!-- Kartu Nilai -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-primary card-hover transition duration-300">
+                    <div class="text-3xl text-primary mb-3">🤝</div>
+                    <h3 class="text-xl font-bold text-text-dark mb-2">Nilai Inti</h3>
+                    <p class="text-gray-600">Kolaborasi, Akurasi, Keterbukaan, dan Penghormatan terhadap kearifan lokal adalah pilar utama kami.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cerita Kami (How We Started) -->
+    <section class="bg-white py-20 border-t border-gray-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-center text-text-dark mb-12">Cerita Kami</h2>
+            <div class="text-lg text-gray-700 space-y-6">
+                <p>Tribus lahir dari kecintaan yang mendalam terhadap Indonesia. Pendirinya menyadari adanya celah informasi yang kredibel dan terpusat mengenai ribuan suku yang tersebar di seluruh kepulauan. Seringkali, informasi budaya berharga hanya tersedia dalam jurnal akademik yang sulit dijangkau atau lisan semata.</p>
+                <p>Pada tahun 2023, kami mulai membangun kerangka digital yang tidak hanya berfungsi sebagai database, tetapi juga sebagai panggung untuk cerita yang belum terungkap. Kami bekerja sama dengan para ahli etnografi, sejarawan, dan yang terpenting, komunitas suku itu sendiri, untuk memastikan setiap detail disajikan dengan akurat dan hormat. Hari ini, Tribus adalah wadah bagi siapa saja yang ingin belajar, mengagumi, dan membantu melestarikan warisan bangsa.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tim Kami (Siapa Kami) - Disesuaikan menjadi dua orang: Alpino dan Maritza -->
+    <section class="py-20 bg-soft-gray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-center text-text-dark mb-12">Tim Pendiri Kami</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:w-2/3 mx-auto">
+                <!-- Anggota Tim 1: Alpino -->
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center card-hover transition duration-300">
+                    <img class="w-24 h-24 rounded-full mx-auto mb-4 object-cover" src="https://placehold.co/100x100/b7a379/FFFFFF?text=A" onerror="this.onerror=null; this.src='https://placehold.co/100x100/b7a379/FFFFFF?text=A';" alt="Foto Alpino">
+                    <h3 class="text-xl font-bold text-text-dark">Alpino</h3>
+                    <p class="text-primary mb-3">CEO & Kurator Konten</p>
+                    <p class="text-sm text-gray-600">Memimpin visi Tribus dan memastikan kekayaan konten budaya tersampaikan dengan baik.</p>
+                </div>
+                <!-- Anggota Tim 2: Maritza -->
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center card-hover transition duration-300">
+                    <img class="w-24 h-24 rounded-full mx-auto mb-4 object-cover" src="https://placehold.co/100x100/7A5243/FFFFFF?text=M" onerror="this.onerror=null; this.src='https://placehold.co/100x100/7A5243/FFFFFF?text=M';" alt="Foto Maritza">
+                    <h3 class="text-xl font-bold text-text-dark">Maritza</h3>
+                    <p class="text-secondary mb-3">Chief Technology Officer (CTO)</p>
+                    <p class="text-sm text-gray-600">Bertanggung jawab atas infrastruktur dan pengembangan platform digital Tribus.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+    <div>
+        <div class="lus1">
+            <img src="images/logo.png" alt="logo_tribus" style="
+                width: 250px;
+                height: 125px;
+                object-fit: cover;
+                position: relative;
+            ">
+            <p style="padding-left: 40px;"><b>BANTUAN</b></p>
+            <a href="../page_tentang/coab.html"><P href style="padding-left: 40px; color: #fff;">Hubungi Kami</P></a>
+            <a href="../page_faqs/faq.html"><p style="padding-left: 40px; color: #fff;">FAQs</p></a>
+            <a href="../page_ulasan/ulasan.html"><p style="padding-left: 40px; color: #fff;">Ratting</p></a>
+        </div>
+        <div class="lus2">
+            <p>Visi</p>
+            <p>Visi kami adalah ingin semua orang dapat<br> mengetahui berbagai macam suku Di <br>Indonesia</p>
+        </div>
+        <div calss="ayam" >
+           
+        </div>
+         <p style="transform: translateY(15px);">&copy; Hak Cipta Tribus. Semua hak dilindungi.</p>
+    </div>
+   
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'inter', sans-serif;
+    line-height: 1.6;
+    display: fixed;
+    color: #333;
+} 
+header {
+    background: #d9d9d9;
+    color: #121212;
+    padding: 2px 50px;
+    height: 50px;
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+header #logo {
+    width: 150px;
+    height: auto;
+    
+}
+header img {
+    width: 20cpx;
+    height: auto;
+}
+#bg {
+    background-color: #b3b3b3;
+    width: 20px;
+    height: auto;
+    border-radius: 100px;
+    box-shadow: #000 1px 1px 5px;
+}
+header h1 {
+    font-size: 24px;
+}
+nav ul li {
+    display: inline;
+    list-style: none;
+}
+nav ul li {
+    margin-left: 20px;
+}
+nav ul li a {
+    color: #151515;
+    text-decoration: none;
+    transition: 0.3s;
+}
+nav ul li a:hover {
+    color: #38bdf8;
+}
+.hero {
+    height: 70vh;
+    background-image: url(../images/hero.png);
+    background: url('images/hero.png') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: auto 20px;
+}
+.hero g {
+ transform: translate(0, -50px);
+}
+.hero p {
+    font-size: 18px;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+.section {
+    padding: 60px 50px;
+    text-align: center;
+}
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.pc {
+    transform: translate(0, 5px);
+}
+.card {
+    padding: 20px;
+
+    transition: 0.3s;
+}
+.kurt {
+    padding: 20px;
+
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.qq {
+    display: flex;
+    align-items: flex-end;
+    height: 2000;
+    gap: 100px;
+    justify-content: left;
+    background-color: #456882;
+    flex-direction: row;
+    flex-wrap: nowrap;
+}
+.pp {
+    display: flex;
+    align-items: flex-end;
+    gap: 100px 400px;
+    justify-content: left;
+    background-color: azure;
+    flex-direction: row;
+    flex-wrap: nowrap;
+}
+.kartu {
+  display: flex;
+    gap: 40px 50px;
+  width: 1050px;
+  color: azure;
+  text-align: left;
+  align-items: center;
+  justify-content: center;
+}
+.kartu2 {
+  display: flex;
+  gap: 0 80px;
+  width: 1000px;
+  margin-top: 100px;
+  margin-left: 50px;
+  color: azure;
+  text-align: right;
+  align-items: flex-start;
+  justify-content: flex-end;
+}
+.price {
+  color: grey;
+  font-size: 22px;
+}
+
+.card button {
+  border: none;
+  outline: 0;
+  padding: 12px;
+  color: white;
+  background-color: #000;
+  text-align: center;
+  cursor: pointer;
+  width: 100%;
+  font-size: 18px;
+}
+
+.card button:hover {
+  opacity: 0.7;
+}
+.provil-container {
+    display: flex;
+    justify-content: left;
+    padding: 20px;
+    gap: 40px;
+    margin: auto;
+    background-color: #f1f5f9;
+    box-shadow: 0 4px 8px 4px rgba(0, 0, 0, 0.2);
+}
+.warnat {
+    color: #1e293b;
+}
+.foto-profil {
+    background-color: #38bdf8;
+    width: 100px;
+    aspect-ratio: 10/1;
+}
+.info-profil {
+    text-align: left;
+    width: 250px;
+    height: auto;
+    border-radius: 10px;
+    background-color: rgb(218, 224, 230);
+}
+.faq {
+    text-align: left;
+    max-width: 800px;
+    margin: 20px auto;
+    color: #ffffff;
+    background-color: #1e293b;
+    display: block;
+    padding: 20px;
+    justify-content: space-around;
+    border-radius: 10px;
+}
+div h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+form {
+    max-width: 600px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background-color: #f1f5f9;
+    padding: 20px;
+    justify-content: space-around;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+.kh {
+    color: #ffffff;
+    background-color: #1e293b;
+    flex-direction: row;
+}
+footer {
+    display: grid;
+    grid-template-columns: repeat(1 3fr);
+    background: #456882;
+    color: #fff;
+    text-align: center;
+    align-items: center;
+    padding: 20px;
+    margin-top: 40px;
+    background-position-y: absolute;
+  
+}
+.lus1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    text-align: justify;
+}
+.lus2 {
+    display: flex;
+    transform: translatey(-75px);
+    flex-direction: column;
+    justify-content: flex-start;
+    text-align: justify;
+    margin-left: 550px;
+}
+.ayam {
+    display: flex;
+    transform: translatey(-5000px);
+    flex-direction: column;
+    justify-content: flex-end;
+    text-align: right;
+    height: 414px;
+    width: 1440px;
+    overflow: hidden;
+}

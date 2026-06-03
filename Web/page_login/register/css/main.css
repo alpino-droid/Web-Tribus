@@ -1,0 +1,259 @@
+/* Import Google Fonts - Playfair Display dan Roboto */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap');
+
+:root {
+    --color-brown-dark: #6e5e49;
+    --color-brown-light: #d4c2a7;
+    --color-background-map: #b2a088;
+    --color-text-dark: #333;
+    --color-text-light: #555;
+    --color-google-border: #ccc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f4f4; /* Warna background keseluruhan */
+}
+
+.login-container {
+    display: flex;
+    width: 100%;
+    max-width: 1200px; /* Lebar maksimal halaman */
+    min-height: 800px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Bagian Peta (Kiri) --- */
+.map-section {
+    flex: 1;
+    background-color: var(--color-background-map);
+    position: relative;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* Posisikan logo di bawah */
+    color: var(--color-brown-dark);
+    /* Ganti ini dengan background image peta yang sebenarnya */
+    background-image: url(../images/image\ 16.png); 
+    background-size: cover;
+    background-position-y: -1px;
+    background-position-x: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 700;
+    position: absolute;
+    left: 40px;
+    bottom: 40px;
+    transform: translateY(-650px);
+}
+
+
+/* --- Bagian Form Login (Kanan) --- */
+.form-section {
+    flex: 1;
+    background-color: white;
+    padding: 80px 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 8px;
+    color: var(--color-text-dark);
+    font-weight: 700;
+}
+
+header p {
+    font-size: 18px;
+    color: var(--color-text-light);
+    margin-bottom: 40px;
+}
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    border-color: var(--color-brown-dark);
+}
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.forgot-password {
+    color: var(--color-brown-dark);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+/* Kustomisasi Checkbox */
+.checkbox-container {
+    display: block;
+    position: relative;
+    padding-left: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    user-select: none;
+    color: var(--color-text-light);
+}
+
+.checkbox-container input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+.checkmark {
+    position: absolute;
+    top: 2px;
+    left: 0;
+    height: 15px;
+    width: 15px;
+    background-color: #eee;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.checkbox-container input:checked ~ .checkmark {
+    background-color: var(--color-brown-dark);
+    border-color: var(--color-brown-dark);
+}
+
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+.checkbox-container input:checked ~ .checkmark:after {
+    display: block;
+}
+
+.checkbox-container .checkmark:after {
+    left: 5px;
+    top: 2px;
+    width: 4px;
+    height: 8px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+/* Tombol */
+.btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.btn-login {
+    background-color: var(--color-brown-light);
+    color: var(--color-brown-dark);
+    margin-bottom: 20px;
+}
+
+.btn-login:hover {
+    background-color: #c2b098;
+}
+
+.btn-google {
+    background-color: white;
+    color: var(--color-text-dark);
+    border: 1px solid var(--color-google-border);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-google img {
+    margin-right: 10px;
+}
+
+.btn-google:hover {
+    background-color: #f7f7f7;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 30px;
+}
+
+footer p {
+    font-size: 14px;
+    color: var(--color-text-light);
+}
+
+.signup-link {
+    color: var(--color-brown-dark);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.signup-link:hover {
+    text-decoration: underline;
+}
+
+/* Media Query untuk Responsif */
+@media (max-width: 900px) {
+    .login-container {
+        flex-direction: column;
+        min-height: 100vh;
+        max-width: 100%;
+    }
+
+    .map-section {
+        display: none; /* Sembunyikan peta pada layar kecil */
+    }
+
+    .form-section {
+        padding: 60px 40px;
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+}

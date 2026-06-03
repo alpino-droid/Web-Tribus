@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hubungi Kami - Tribus</title>
+    <!-- Memuat Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FONT DIUBAH KEMBALI KE ISTOK WEB -->
+    <link href="https://fonts.googleapis.com/css2?family=Istok+Web:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Mengatur font dasar dan mendefinisikan variabel warna */
+        body {
+            /* FONT DIKEMBALIKAN KE 'Istok Web' UNTUK SEMUA ELEMEN */
+            font-family: 'Istok Web', sans-serif;
+            /* WARNA LATAR BELAKANG UTAMA DIUBAH KE PUTIH */
+            background-color: #ffffff; 
+            /* Mendefinisikan variabel warna aksen global */
+            --accent-color: #b7a379;
+            --accent-dark: #a08d6c;
+        }
+
+        header {
+        background: #d9d9d9;
+        color: #121212;
+        padding: 2px 50px;
+        height: 50px;
+        width: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 1;
+        }
+        header #logo {
+            width: 150px;
+            height: auto;
+            
+        }
+        header img {
+            width: 20px;
+            height: auto;
+        }
+        #bg {
+            background-color: #b3b3b3;
+            width: 20px;
+            height: auto;
+            border-radius: 100px;
+            box-shadow: #000 1px 1px 5px;
+        }
+        header h1 {
+            font-size: 24px;
+        }
+        nav ul {
+            display: flex;
+            column-gap: 4.5px;
+        }
+        
+        nav ul li {
+            display: inline;
+            list-style: none;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav ul li a {
+            color: #151515;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+        /* Style untuk judul utama */
+        .section-title {
+            font-weight: 700; /* Istok Web Bold */
+            color: #333;
+        }
+
+        /* Menghapus penyesuaian font sekunder, semua menggunakan Istok Web sekarang */
+        p, a, ul, li, label, nav a, .font-bold, .font-semibold, h2, h5 {
+            font-family: 'Istok Web', sans-serif;
+        }
+        
+        /* Kelas utilitas kustom untuk warna dominan (#b7a379) */
+        .bg-accent {
+            background-color: var(--accent-color);
+            transition: background-color 0.2s;
+        }
+        .bg-accent:hover {
+            background-color: var(--accent-dark);
+        }
+        .text-accent { color: var(--accent-color); }
+        .border-accent { border-color: var(--accent-color); }
+        
+        /* Style untuk ikon bulat di bagian 'Hubungi Kami' */
+        .icon-circle {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            background-color: var(--accent-color); /* Menggunakan warna dominan baru */
+            flex-shrink: 0;
+        }
+        
+        /* Style untuk input form */
+        .form-input {
+            border: 1px solid #e5e7eb;
+            padding: 10px 15px;
+            border-radius: 8px;
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            width: 100%;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: var(--accent-color); /* Menggunakan warna dominan baru */
+            box-shadow: 0 0 0 3px rgba(183, 163, 121, 0.4); /* Warna shadow kustom */
+        }
+        
+        /* Warna teks dan latar belakang standar */
+        .text-subx-grey { color: #555; }
+        .text-subx-dark { color: #222; }
+
+        footer {
+    display: grid;
+    grid-template-columns: repeat(1 3fr);
+    background: #b7a379;
+    color: #fff;
+    text-align: center;
+    align-items: center;
+    padding: 20px;
+    margin-top: 100px;
+    background-position-y: absolute;
+    background-image: url(../images/image\ 16.png);
+    background-repeat: no-repeat;
+    background-size: 700px;
+    background-position-y: -150px;
+    background-position-x: 1205px;
+}
+.lus1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    text-align: justify;
+}
+.lus2 {
+    display: flex;
+    transform: translatey(-75px);
+    flex-direction: column;
+    justify-content: flex-start;
+    text-align: justify;
+    margin-left: 550px;
+}
+.ayam {
+    display: flex;
+    transform: translatey(-5000px);
+    flex-direction: column;
+    justify-content: flex-end;
+    text-align: right;
+    height: 414px;
+    width: 1440px;
+    overflow: hidden;
+    height: 80%;
+    width: auto ;
+}
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <!-- 1. Navigation Bar -->
+    <header>
+        <a href="../landing_page/landing-page.php"><IMG id="logo" SRC="IMAGES/lomgo.png" height="80px" width="80px"></a>
+        <nav>
+            <ul>
+                <li><a href="../page_login/Login/wilayah.html">Login</a></li>
+                <li><a href="../page_tentang-kami/tentang.html">Tentang</a></li>
+                <li><a href="../page_faqs/faq.html">FAQs</a></li>
+                <li><a href="../page_forum-diskusi/forum-diskusi.php">Diskusi</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Container Utama Konten -->
+    <div class="flex-grow max-w-6xl w-full mx-auto px-4 py-16 sm:py-24">
+
+        <!-- 2. Header Section (Hubungi Kami) -->
+        <section class="text-center mb-16">
+            <h1 class="text-3xl font-bold text-subx-dark mb-4">Hubungi Kami</h1>
+            <p class="text-lg text-subx-grey max-w-3xl mx-auto">
+                Tertarik untuk mempelajari lebih dalam tentang keindahan dan keragaman suku-suku di Indonesia? Kami siap membantu menjawab pertanyaan Anda.
+            </p>
+        </section>
+
+        <!-- 3. Main Content (Hubungi Kami & Kirim Pesan) -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-20">
+
+            <!-- Kiri: Hubungi Kami -->
+            <div>
+                <h2 class="text-3xl font-bold text-subx-dark mb-4">Hubungi Kami</h2>
+                <p class="text-subx-grey mb-8 max-w-md">
+                   Tim Tribus berkomitmen untuk memberikan informasi yang akurat dan mendalam tentang berbagai macam suku, adat istiadat, serta budaya yang tersebar di seluruh Nusantara. Jangan ragu untuk menghubungi kami melalui formulir di bawah ini atau melalui kontak yang tertera.
+                </p>
+
+                <!-- Detail Kontak -->
+                <div class="space-y-6">
+                    <!-- Alamat -->
+                    <div class="flex items-center space-x-4">
+                        <!-- Icon menggunakan warna accent (#b7a379) via icon-circle -->
+                        <div class="icon-circle">
+                            <!-- SVG Map Pin Icon -->
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.727A8 8 0 0110.5 20.828l-5.657-5.657a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        </div>
+                        <div>
+                            <p class="font-medium text-subx-dark">Alamat</p>
+                            <!-- ALAMAT DIUBAH KE INDONESIA -->
+                            <p class="text-subx-grey text-sm">Jalan Sudirman No. 12, Jakarta Pusat, Indonesia</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Nomor Telepon -->
+                    <div class="flex items-center space-x-4">
+                        <div class="icon-circle">
+                            <!-- SVG Phone Icon -->
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 00.948.684l1.498 4.493a1 1 0 00.528.432l1.328.886c1.376.545 3.018.337 4.385-.542l1.989-1.99a.5.5 0 00-.01-1.127l-3-2a1 1 0 00-1.119-.07l-2.478 1.487a2 2 0 01-1.745 0l-1.488-.992a.5.5 0 00-.28-.088H5a2 2 0 00-2 2z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10a1 1 0 11-2 0 1 1 0 012 0z"></path></svg>
+                        </div>
+                        <div>
+                            <p class="font-medium text-subx-dark">Nomor Telepon</p>
+                            <p class="text-subx-grey text-sm">+123-456-7890</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Email -->
+                    <div class="flex items-center space-x-4">
+                        <div class="icon-circle">
+                            <!-- SVG Mail Icon -->
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.893 5.262 7.893-5.262M3 8V6a2 2 0 012-2h14a2 2 0 012 2v2m-18 6v4a2 2 0 002 2h14a2 2 0 002-2v-4m-18 0l7.893 5.262 7.893-5.262"></path></svg>
+                        </div>
+                        <div>
+                            <p class="font-medium text-subx-dark">Email</p>
+                            <!-- LINK EMAIL DIUBAH KE .CO.ID -->
+                            <a href="mailto:hello@tribus.co.id" class="text-subx-grey text-sm hover:text-accent">hello@tribus.co.id</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ikuti Kami: HANYA TWITTER DAN INSTAGRAM, menggunakan bg-accent -->
+                <div class="mt-12">
+                    <p class="font-medium text-subx-dark mb-4">Ikuti Kami:</p>
+                    <div class="flex space-x-3">
+                        <!-- 1. Twitter Icon (menggunakan bg-accent) -->
+                        <a href="#" class="w-10 h-10 rounded-full flex items-center justify-center text-white bg-accent" title="Twitter">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 4.103c-.795.353-1.649.588-2.52.66.914-.546 1.61-1.398 1.933-2.417-.857.509-1.808.88-2.797 1.08-.809-.858-1.96-1.393-3.237-1.393-2.433 0-4.407 1.974-4.407 4.407 0 .346.04.68.118 1.002-3.669-.184-6.924-1.942-9.102-4.618-.379.653-.597 1.418-.597 2.234 0 1.528.777 2.876 1.956 3.664-.72-.022-1.397-.22-1.986-.549l-.001.055c0 2.138 1.52 3.921 3.535 4.33a1.734 1.734 0 01-.784.03 4.417 4.417 0 001.64 3.468c-1.458 1.143-3.293 1.83-5.293 1.83-.343 0-.68-.02-.979-.063 1.914 1.229 4.18 1.956 6.618 1.956 7.94 0 12.28-6.586 12.28-12.28 0-.188-.004-.374-.013-.56.842-.607 1.572-1.365 2.15-2.235z"></path></svg>
+                        </a>
+                        <!-- 2. Instagram Icon (menggunakan bg-accent) -->
+                        <a href="#" class="w-10 h-10 rounded-full flex items-center justify-center text-white bg-accent" title="Instagram">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07c3.275.148 4.908 1.636 4.908 4.677 0 3.04-.218 3.398-.218 3.398s-.36.71-.36 1.838v.25c0 1.129.36 1.838.36 1.838s.218.358.218 3.398c0 3.04-1.633 4.53-4.908 4.677-1.266.058-1.646.07-4.85.07-3.204 0-3.584-.012-4.85-.07-3.275-.148-4.908-1.636-4.908-4.677 0-3.04.218-3.398.218-3.398s.36-.71.36-1.838v-.25c0-1.129-.36-1.838-.36-1.838s-.218-.358-.218-3.398c0-3.04 1.633-4.53 4.908-4.677 1.266-.058 1.646-.07 4.85-.07zm-1.848 3.163a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11zm.001 2a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7zm6.208-1.72a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Kanan: Kirim Pesan (Latar Belakang Putih) -->
+            <div class="bg-white p-8 rounded-xl shadow-lg">
+                <h2 class="text-3xl font-bold text-subx-dark mb-6">Kirim Pesan</h2>
+                
+                <!-- ID FORM DIUBAH KE 'contact-form-tribus' AGAR KONSISTEN DENGAN MEREK -->
+                <form id="contact-form-tribus" class="space-y-4"> 
+                    <!-- Nama (Placeholder) -->
+                    <div>
+                        <input type="text" id="name" name="name" placeholder="Nama" required
+                            class="form-input">
+                    </div>
+
+                    <!-- Alamat Email (Placeholder) -->
+                    <div>
+                        <input type="email" id="email" name="email" placeholder="Alamat Email" required
+                            class="form-input">
+                    </div>
+
+                    <!-- Pesan (Placeholder) -->
+                    <div>
+                        <textarea id="message" name="message" rows="5" placeholder="Pesan" required
+                            class="form-input resize-none"></textarea>
+                    </div>
+
+                    <!-- Checkbox (Persyaratan) -->
+                    <div class="flex items-start pt-2">
+                        <!-- Checkbox menggunakan warna accent (#b7a379) -->
+                        <input type="checkbox" id="terms" name="terms" required 
+                            class="mt-1 mr-2 border-gray-300 rounded" 
+                            style="color: var(--accent-color); --tw-ring-color: var(--accent-color);">
+                        <label for="terms" class="text-xs text-subx-grey">
+                            Dengan mengirimkan, Anda menyetujui pemrosesan data pribadi Anda sebagaimana tercantum dalam <a href="#" class="text-accent hover:underline">Kebijakan Privasi.</a>
+                        </label>
+                    </div>
+
+                    <!-- Tombol Kirim (menggunakan bg-accent) -->
+                    <div class="pt-2 flex justify-end">
+                        <button type="submit"
+                            class="py-3 px-8 text-white font-bold rounded-lg shadow-lg bg-accent transform transition duration-150 hover:scale-[1.01] active:scale-95">
+                            Kirim
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. Footer (tetap dark) -->
+   <footer>
+    <div>
+        <div class="lus1">
+            <img src="images/logo.png" alt="logo_tribus" style="
+                width: 250px;
+                height: 125px;
+                object-fit: cover;
+                position: relative;
+            ">
+            <p style="padding-left: 40px;"><b>BANTUAN</b></p>
+            <a href="../page_tentang/coab.html"><P href style="padding-left: 40px; color: #fff;">Hubungi Kami</P></a>
+            <a href="../page_faqs/faq.html"><p style="padding-left: 40px; color: #fff;">FAQs</p></a>
+            <a href="../page_ulasan/ulasan.php"><p style="padding-left: 40px; color: #fff;">Ratting</p></a>
+        </div>
+        <div class="lus2">
+            <p>Visi</p>
+            <p>Visi kami adalah ingin semua orang dapat<br> mengetahui berbagai macam suku Di <br>Indonesia</p>
+        </div>
+        <div calss="ayam" >
+           
+        </div>
+         <p style="transform: translateY(10px);">&copy; Hak Cipta Tribus. Semua hak dilindungi.</p>
+    </div>
+   
+</footer>
+    
+    <script>
+        // Menggunakan fungsi penanganan form yang aman
+        document.getElementById('contact-form-tribus').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            // Mengganti tombol kirim dengan pesan sukses
+            const submitButton = this.querySelector('button[type="submit"]');
+            
+            submitButton.textContent = 'Berhasil Terkirim!';
+            submitButton.classList.remove('bg-accent'); // Hapus warna accent
+            submitButton.classList.add('bg-green-500');
+            submitButton.disabled = true;
+
+            // Reset tombol setelah beberapa detik (Simulasi sukses)
+            setTimeout(() => {
+                submitButton.textContent = 'Kirim';
+                submitButton.classList.add('bg-accent'); // Kembalikan ke warna accent
+                submitButton.classList.remove('bg-green-500');
+                submitButton.disabled = false;
+                this.reset();
+            }, 3000);
+        });
+    </script>
+
+</body>
+</html>

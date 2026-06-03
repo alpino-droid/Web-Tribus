@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Tribus</title>
+    <!-- Memuat Tailwind CSS dari CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- MEMPERBARUI FONT: Mengganti Inter dengan Istok Web -->
+    <link href="https://fonts.googleapis.com/css2?family=Istok+Web:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Bagian CSS Kustom dan Penyesuaian -->
+    <style>
+        /* Pengaturan Dasar dan Tema Warna */
+        body {
+            /* FONT DIUBAH MENJADI ISTOK WEB */
+            font-family: 'Istok Web', sans-serif;
+            background-color: #b7a379; /* WARNA BARU: #b7a379 */
+            /* Pola latar belakang halus dihilangkan untuk tampilan yang lebih bersih */
+        }
+        
+        /* Gaya Kartu Utama (Kontainer FAQ) */
+        .main-card {
+            /* Bayangan disesuaikan dengan warna #b7a379 (RGB 183, 163, 121) */
+            box-shadow: 0 15px 30px rgba(183, 163, 121, 0.3), 0 5px 10px rgba(183, 163, 121, 0.15);
+        }
+        
+        /* Warna Aksen (Warna Baru: #b7a379) */
+        .text-accent {
+            color: #b7a379; 
+        }
+        .border-accent {
+             border-color: #b7a379;
+        }
+
+        /* Gaya Accordion: Transisi Jawaban */
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            /* Transisi yang halus saat membuka/menutup */
+            transition: max-height 0.4s ease-in-out, padding 0.4s ease-in-out;
+        }
+        .faq-answer.open {
+            max-height: 500px; 
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+            background-color: #FFFDEE; /* Latar belakang jawaban saat terbuka */
+        }
+        
+        /* Gaya Pertanyaan (Tombol) */
+        .faq-question {
+            transition: background-color 0.3s ease, border-left 0.3s ease;
+            border-left: 5px solid transparent; /* Garis aksen kiri default (transparan) */
+        }
+        
+        /* Efek Hover pada Pertanyaan */
+        .faq-question:hover {
+            background-color: #E6E0D2; /* Warna hover turunan dari #b7a379 yang lebih terang */
+            border-left-color: #b7a379; /* Menampilkan garis aksen warna baru */
+        }
+        .faq-question:hover .arrow {
+            /* Sedikit efek perbesaran pada panah saat hover */
+            transform: scale(1.1);
+        }
+
+        /* Gaya Panah saat Terbuka */
+        .arrow.rotate-180 {
+            color: #b7a379; /* Ganti warna panah menjadi aksen saat terbuka */
+            transform: rotate(180deg) !important;
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+
+    <!-- UBAH LEBAR MAKSIMUM dari max-w-xl kembali ke max-w-2xl (ukuran sedang) dan sesuaikan padding -->
+    <div class="max-w-2xl mx-auto bg-white main-card rounded-2xl p-6 sm:p-10">
+        <header class="text-center mb-10">
+            
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-gray-800 mb-2">
+                <span class="text-accent">| FAQ |</span>
+            </h1>
+            <h2 class="text-xl sm:text-2xl font-bold text-gray-700">
+                Pertanyaan Seputar Tribus
+            </h2>
+            <p class="mt-4 text-gray-600 italic">
+                Temukan jawaban cepat mengenai keragaman budaya dan cara kerja platform kami.
+            </p>
+        </header>
+
+        <section id="faq-list" class="space-y-4">
+            <!-- FAQ Kategori: Tentang Website -->
+            <h3 class="text-2xl font-extrabold text-gray-800 mt-8 mb-4 border-b-4 border-accent pb-2">Tentang Website</h3>
+            
+            <div class="faq-item rounded-xl bg-white border border-gray-300 shadow-lg hover:shadow-xl transition duration-300">
+                <!-- Atribut ARIA dan ID dikembalikan untuk fungsionalitas JS -->
+                <button class="faq-question w-full flex justify-between items-center p-5 text-left font-semibold text-lg text-gray-800 rounded-xl transition duration-200 focus:outline-none" aria-expanded="false" aria-controls="answer1" id="question1">
+                    <span>1. Apa itu Website Tribus?</span>
+                    <svg class="arrow w-6 h-6 text-gray-500 transform transition-all duration-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div id="answer1" class="faq-answer px-5 text-gray-700" role="region" aria-labelledby="question1">
+                    <p>Website ini adalah platform digital yang didedikasikan untuk mendokumentasikan, mengarsipkan, dan menyajikan informasi mengenai <strong>keragaman suku bangsa di seluruh Indonesia</strong>. Tujuannya adalah mempromosikan pemahaman dan apresiasi terhadap warisan budaya nusantara.</p>
+                </div>
+            </div>
+
+            <div class="faq-item rounded-xl bg-white border border-gray-300 shadow-lg hover:shadow-xl transition duration-300">
+                <button class="faq-question w-full flex justify-between items-center p-5 text-left font-semibold text-lg text-gray-800 rounded-xl transition duration-200 focus:outline-none" aria-expanded="false" aria-controls="answer2" id="question2">
+                    <span>2. Apa saja informasi yang dapat saya temukan di sini?</span>
+                    <svg class="arrow w-6 h-6 text-gray-500 transform transition-all duration-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div id="answer2" class="faq-answer px-5 text-gray-700" role="region" aria-labelledby="question2">
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li><strong>Profil Suku:</strong> Nama, lokasi geografis, populasi (jika tersedia).</li>
+                        <li><strong>Budaya & Tradisi:</strong> Bahasa, sistem kekerabatan, upacara adat.</li>
+                        <li><strong>Kesenian:</strong> Tarian, musik, alat musik, kerajinan tangan.</li>
+                        <li><strong>Pakaian & Rumah Adat:</strong> Deskripsi dan gambar.</li>
+                        <li><strong>Sejarah Singkat:</strong> Asal-usul dan migrasi.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item rounded-xl bg-white border border-gray-300 shadow-lg hover:shadow-xl transition duration-300">
+                <button class="faq-question w-full flex justify-between items-center p-5 text-left font-semibold text-lg text-gray-800 rounded-xl transition duration-200 focus:outline-none" aria-expanded="false" aria-controls="answer3" id="question3">
+                    <span>3. Apakah informasi di website ini akurat?</span>
+                    <svg class="arrow w-6 h-6 text-gray-500 transform transition-all duration-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div id="answer3" class="faq-answer px-5 text-gray-700" role="region" aria-labelledby="question3">
+                    <p>Kami berusaha keras untuk memastikan semua informasi bersumber dari **studi etnografi, publikasi akademis, data resmi pemerintah (seperti BPS), dan penelitian lapangan**. Namun, karena keragaman suku sangat dinamis, kami menyambut baik masukan korektif dari pengguna dan ahli.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Kategori: Penggunaan dan Konten -->
+            <h3 class="text-2xl font-extrabold text-gray-800 mt-8 mb-4 border-b-4 border-accent pb-2">Penggunaan dan Konten</h3>
+            
+            <div class="faq-item rounded-xl bg-white border border-gray-300 shadow-lg hover:shadow-xl transition duration-300">
+                <button class="faq-question w-full flex justify-between items-center p-5 text-left font-semibold text-lg text-gray-800 rounded-xl transition duration-200 focus:outline-none" aria-expanded="false" aria-controls="answer4" id="question4">
+                    <span>4. Bagaimana cara saya mencari informasi tentang suku tertentu?</span>
+                    <svg class="arrow w-6 h-6 text-gray-500 transform transition-all duration-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div id="answer4" class="faq-answer px-5 text-gray-700" role="region" aria-labelledby="question4">
+                    <p>Anda dapat menggunakan beberapa cara:</p>
+                    <ul class="list-disc pl-5 mt-2 space-y-1">
+                        <li><strong>Kolom Pencarian:</strong> Ketik nama suku atau lokasi geografis di kolom pencarian.</li>
+                        <li><strong>Filter/Kategori:</strong> Telusuri berdasarkan pulau (Sumatera, Jawa, Kalimantan, dll.) atau provinsi.</li>
+                        <li><strong>Indeks A-Z:</strong> Jelajahi daftar suku secara alfabetis.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item rounded-xl bg-white border border-gray-300 shadow-lg hover:shadow-xl transition duration-300">
+                <button class="faq-question w-full flex justify-between items-center p-5 text-left font-semibold text-lg text-gray-800 rounded-xl transition duration-200 focus:outline-none" aria-expanded="false" aria-controls="answer5" id="question5">
+                    <span>5. Apakah saya boleh menggunakan informasi dan gambar dari website ini?</span>
+                    <svg class="arrow w-6 h-6 text-gray-500 transform transition-all duration-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div id="answer5" class="faq-answer px-5 text-gray-700" role="region" aria-labelledby="question5">
+                    <p><strong>Penggunaan Non-Komersial:</strong> Penggunaan untuk keperluan edukasi, penelitian, atau pribadi **diperbolehkan** dengan **wajib mencantumkan sumber (website ini)** secara jelas.</p>
+                    <p class="mt-2"><strong>Penggunaan Komersial:</strong> Harus mendapatkan **izin tertulis** dari tim pengelola website terlebih dahulu.</p>
+                    <p class="mt-2 text-sm italic">*Catatan: Beberapa gambar mungkin memiliki hak cipta pihak ketiga yang harus dihormati.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item rounded-xl bg-white border border-gray-300 shadow-lg hover:shadow-xl transition duration-300">
+                <button class="faq-question w-full flex justify-between items-center p-5 text-left font-semibold text-lg text-gray-800 rounded-xl transition duration-200 focus:outline-none" aria-expanded="false" aria-controls="answer6" id="question6">
+                    <span>6. Bagaimana jika saya menemukan kesalahan atau ingin menambahkan informasi?</span>
+                    <svg class="arrow w-6 h-6 text-gray-500 transform transition-all duration-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div id="answer6" class="faq-answer px-5 text-gray-700" role="region" aria-labelledby="question6">
+                    <p>Kami sangat menghargai kontribusi Anda! Silakan kirimkan masukan, koreksi, atau informasi tambahan melalui halaman **Kontak Kami** atau **Kirim Kontribusi**. Tim kami akan meninjau dan memverifikasi data sebelum memperbaruinya di website.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Kategori: Kontribusi dan Kolaborasi -->
+            <h3 class="text-2xl font-extrabold text-gray-800 mt-8 mb-4 border-b-4 border-accent pb-2">Kontribusi dan Kolaborasi</h3>
+            
+            <div class="faq-item rounded-xl bg-white border border-gray-300 shadow-lg hover:shadow-xl transition duration-300">
+                <button class="faq-question w-full flex justify-between items-center p-5 text-left font-semibold text-lg text-gray-800 rounded-xl transition duration-200 focus:outline-none" aria-expanded="false" aria-controls="answer7" id="question7">
+                    <span>7. Apakah saya bisa berkontribusi sebagai penulis atau peneliti?</span>
+                    <svg class="arrow w-6 h-6 text-gray-500 transform transition-all duration-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div id="answer7" class="faq-answer px-5 text-gray-700" role="region" aria-labelledby="question7">
+                    <p>Ya! Kami terbuka untuk kolaborasi dengan etnografer, sejarawan, akademisi, dan individu yang memiliki pengetahuan mendalam tentang suku di Indonesia. Silakan hubungi kami dengan melampirkan portofolio atau proposal penelitian Anda.</p>
+                </div>
+            </div>
+            
+        </section>
+
+        <footer class="mt-10 pt-6 border-t border-gray-300 text-center text-gray-500 text-sm">
+            <p>&copy; 2024 Tribus. Semua Hak Dilindungi.</p>
+        </footer>
+    </div>
+
+    <!-- JavaScript untuk fungsionalitas accordion/buka-tutup telah dikembalikan -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const faqItems = document.querySelectorAll('.faq-item');
+
+            faqItems.forEach(item => {
+                const questionButton = item.querySelector('.faq-question');
+                const answerDiv = item.querySelector('.faq-answer');
+                const arrowIcon = item.querySelector('.arrow');
+
+                questionButton.addEventListener('click', () => {
+                    const isExpanded = questionButton.getAttribute('aria-expanded') === 'true';
+
+                    // Tutup semua jawaban yang sedang terbuka, kecuali item saat ini
+                    faqItems.forEach(otherItem => {
+                        if (otherItem !== item) {
+                            const otherAnswer = otherItem.querySelector('.faq-answer');
+                            const otherButton = otherItem.querySelector('.faq-question');
+                            const otherArrow = otherItem.querySelector('.arrow');
+
+                            if (otherAnswer.classList.contains('open')) {
+                                otherAnswer.classList.remove('open');
+                                otherButton.setAttribute('aria-expanded', 'false');
+                                otherArrow.classList.remove('rotate-180');
+                            }
+                        }
+                    });
+
+                    // Buka atau tutup item yang diklik
+                    if (isExpanded) {
+                        // Menutup
+                        answerDiv.classList.remove('open');
+                        questionButton.setAttribute('aria-expanded', 'false');
+                        arrowIcon.classList.remove('rotate-180');
+                    } else {
+                        // Membuka
+                        answerDiv.classList.add('open');
+                        questionButton.setAttribute('aria-expanded', 'true');
+                        arrowIcon.classList.add('rotate-180');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
